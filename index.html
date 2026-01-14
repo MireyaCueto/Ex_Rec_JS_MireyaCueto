@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Examen Recuperiación 1ºTrim JS - Mireya Cueto Garrido</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <!-- <link rel='stylesheet' type='text/css' media='screen' href='main.css'> -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- <script src='main.js'></script> -->
+</head>
+<body id="body">
+
+    <!-- BUSCADOR -->
+    <div id="buscador" class="input-group mb-3">
+      <input onkeyup="filtra()" type="text" class="form-control" placeholder="Escribe algo para buscar..." aria-label="Producto" aria-describedby="basic-addon1">
+    </div>
+
+    <!-- SELECT -->
+    <select id="select" class="form-select" aria-label="Default select example">
+        <option selected>Open this select menu</option>
+    </select>
+
+    <!-- BOTONES -->
+    <button onclick="pintaPokemonsPorTipo()" type="button" class="btn btn-success">Cargar Pokemons</button>
+    <button onclick="cargaDosTipos()" type="button" class="btn btn-success">Cargar dos categorias</button>
+
+    <!-- MENSAJES -->
+    <div id="mensaje"></div>
+
+    <!-- TABLA -->
+    <table id="tabla" class="table table-striped table-dark">
+      <thead>
+        <tr>
+          <th scope="col">Nombre</th>
+        </tr>
+      </thead>
+      <tbody id="tbody">
+        <!-- aquí irían los resultados -->
+      </tbody>
+    </table>
+
+<script src='main.js'></script>
+</body>
+</html>
